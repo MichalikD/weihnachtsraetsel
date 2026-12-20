@@ -1,4 +1,4 @@
-import {INTRO,INVENTORY,PUZZLES,MORSE,accepts,BRANCHES,CHAINS,NEXT,branchComplete,branchFiles} from './puzzles.js';
+import {INTRO,INVENTORY,PUZZLES,MORSE,accepts,BRANCHES,CHAINS,NEXT,branchComplete,branchFiles} from './puzzles.js?v=2';
 const KEY='weihnachtsarchiv-v2';
 let state={solved:{},hidden:false,selected:'readme'};
 try {const saved=JSON.parse(localStorage.getItem(KEY));if(saved&&typeof saved.solved==='object')state={...state,...saved};}catch{}
