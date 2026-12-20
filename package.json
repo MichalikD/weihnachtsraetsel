@@ -1,0 +1,1 @@
+{"name":"weihnachtsraetsel","private":true,"type":"module","scripts":{"test":"node --test puzzles.test.js"}}
